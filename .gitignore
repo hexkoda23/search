@@ -41,3 +41,10 @@ artifacts/
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+
+# .NET temporary
+.dotnet/
+data/tenants.json
+
+# Temporary files
+dotnet-install.ps1

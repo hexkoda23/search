@@ -46,6 +46,10 @@ var app = builder.Build();
 app.UseSwagger();
 app.UseSwaggerUI();
 
+// Serve static files and default files
+app.UseDefaultFiles();
+app.UseStaticFiles();
+
 
 app.UseHttpsRedirection();
 
